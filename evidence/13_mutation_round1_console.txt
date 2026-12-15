@@ -1,0 +1,28 @@
+M01 bookstore/pricing.py:2 ROR  starter=survived   expanded=killed
+M02 bookstore/pricing.py:4 ROR  starter=survived   expanded=killed
+M03 bookstore/pricing.py:4 BOR  starter=survived   expanded=killed
+M04 bookstore/pricing.py:5 CR   starter=survived   expanded=killed
+M05 bookstore/pricing.py:8 BOR  starter=equivalent expanded=equivalent
+M06 bookstore/pricing.py:14 ROR  starter=survived   expanded=killed
+M07 bookstore/pricing.py:16 ROR  starter=survived   expanded=killed
+M08 bookstore/pricing.py:16 CR   starter=survived   expanded=killed
+M09 bookstore/pricing.py:18 BOR  starter=killed     expanded=killed
+M10 bookstore/pricing.py:21 CR   starter=survived   expanded=killed
+M11 bookstore/pricing.py:26 AOR  starter=survived   expanded=killed
+M12 bookstore/pricing.py:27 AOR  starter=survived   expanded=killed
+M13 bookstore/orders.py:12 ROR  starter=survived   expanded=killed
+M14 bookstore/orders.py:12 BOR  starter=survived   expanded=killed
+M15 bookstore/orders.py:14 ROR  starter=survived   expanded=killed
+M16 bookstore/orders.py:17 AOR  starter=killed     expanded=killed
+M17 bookstore/orders.py:17 CR   starter=survived   expanded=survived
+M18 bookstore/orders.py:24 ROR  starter=survived   expanded=killed
+M19 bookstore/orders.py:30 ROR  starter=survived   expanded=killed
+M20 bookstore/orders.py:32 CR   starter=survived   expanded=survived
+| Suite | Killed | Survived (non-equiv.) | Equivalent | Invalid | Timeout | Mutation score |
+|---|---|---|---|---|---|---|
+| starter | 2 | 17 | 1 | 0 | 0 | 2/(2+17) = **10.5%** |
+| expanded | 17 | 2 | 1 | 0 | 0 | 17/(17+2) = **89.5%** |
+
+Equivalent mutants (justified):
+
+- M05: Line 8 is reached only when line 6 `if premium:` was False, so `premium` is always False there and `coupon or premium` == `coupon` for every input. No test can distinguish it.
