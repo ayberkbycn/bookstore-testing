@@ -1,0 +1,265 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.7, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\AYBERK\Desktop\bookstore_project\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\AYBERK\Desktop\bookstore_project
+plugins: cov-7.1.0
+collecting ... collected 90 items
+
+tests/test_mutation_followup.py::test_O2_stock_decreases_only_for_the_ordered_sku[MUT-M17-A3] PASSED [  1%]
+tests/test_mutation_followup.py::test_O2_stock_decreases_only_for_the_ordered_sku[MUT-M17-C7] PASSED [  2%]
+tests/test_mutation_followup.py::test_O3_cancel_restores_exactly_the_ordered_quantity[MUT-M20-A1] PASSED [  3%]
+tests/test_mutation_followup.py::test_O3_cancel_restores_exactly_the_ordered_quantity[MUT-M20-A5] PASSED [  4%]
+tests/test_mutation_followup.py::test_O3_cancel_restores_exactly_the_ordered_quantity[MUT-M20-C7] PASSED [  5%]
+tests/test_orders.py::test_O1_invalid_order_raises_and_changes_nothing[EP-K2] PASSED [  6%]
+tests/test_orders.py::test_O1_invalid_order_raises_and_changes_nothing[BV-Q2] PASSED [  7%]
+tests/test_orders.py::test_O1_invalid_order_raises_and_changes_nothing[BV-Q1] PASSED [  8%]
+tests/test_orders.py::test_O1_invalid_order_raises_and_changes_nothing[BV-Q6] PASSED [ 10%]
+tests/test_orders.py::test_O1_invalid_order_raises_and_changes_nothing[BV-U1] PASSED [ 11%]
+tests/test_orders.py::test_O1_invalid_order_raises_and_changes_nothing[EP-U1] PASSED [ 12%]
+tests/test_orders.py::test_O1_invalid_order_raises_and_changes_nothing[BV-T1] PASSED [ 13%]
+tests/test_orders.py::test_O1_duplicate_order_id_rejected PASSED         [ 14%]
+tests/test_orders.py::test_O2_valid_quantity_boundaries[BV-Q3] PASSED    [ 15%]
+tests/test_orders.py::test_O2_valid_quantity_boundaries[BV-Q4] PASSED    [ 16%]
+tests/test_orders.py::test_O2_valid_quantity_boundaries[BV-Q5] PASSED    [ 17%]
+tests/test_orders.py::test_O2_minimum_unit_price_is_valid PASSED         [ 18%]
+tests/test_orders.py::test_O2_other_skus_unchanged PASSED                [ 20%]
+tests/test_orders.py::test_O2_flags_are_passed_to_pricing[premium] PASSED [ 21%]
+tests/test_orders.py::test_O2_flags_are_passed_to_pricing[coupon-express] FAILED [ 22%]
+tests/test_orders.py::test_O2_flags_are_passed_to_pricing[express] FAILED [ 23%]
+tests/test_orders.py::test_O2_flags_are_passed_to_pricing[premium-express] PASSED [ 24%]
+tests/test_orders.py::test_O3_ship_placed_order PASSED                   [ 25%]
+tests/test_orders.py::test_O3_cancel_placed_order_restores_stock PASSED  [ 26%]
+tests/test_orders.py::test_O3_cancel_affects_only_its_own_order PASSED   [ 27%]
+tests/test_orders.py::test_O4_terminal_states_reject_transitions[ST-9] PASSED [ 28%]
+tests/test_orders.py::test_O4_terminal_states_reject_transitions[ST-10] PASSED [ 30%]
+tests/test_orders.py::test_O4_terminal_states_reject_transitions[ST-12] PASSED [ 31%]
+tests/test_orders.py::test_O4_terminal_states_reject_transitions[ST-13] PASSED [ 32%]
+tests/test_orders.py::test_O4_duplicate_id_rejected_in_terminal_state[ST-8] PASSED [ 33%]
+tests/test_orders.py::test_O4_duplicate_id_rejected_in_terminal_state[ST-11] PASSED [ 34%]
+tests/test_orders.py::test_O4_unknown_order_id_raises_keyerror[ST-3] PASSED [ 35%]
+tests/test_orders.py::test_O4_unknown_order_id_raises_keyerror[ST-4] PASSED [ 36%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[rate-none-BV-01] PASSED [ 37%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[rate-none-EP-S1] PASSED [ 38%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[rate-all-BV-01] PASSED [ 40%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[rate-all-EP-S1] PASSED [ 41%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[ship-none-BV-01] PASSED [ 42%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[ship-none-EP-S1] PASSED [ 43%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[ship-all-BV-01] PASSED [ 44%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[ship-all-EP-S1] PASSED [ 45%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[total-none-BV-01] PASSED [ 46%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[total-none-EP-S1] PASSED [ 47%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[total-all-BV-01] PASSED [ 48%]
+tests/test_pricing.py::test_P1_negative_subtotal_raises[total-all-EP-S1] PASSED [ 50%]
+tests/test_pricing.py::test_P1_zero_subtotal_is_valid PASSED             [ 51%]
+tests/test_pricing.py::test_P2_discount_threshold_boundaries[BV-04] PASSED [ 52%]
+tests/test_pricing.py::test_P2_discount_threshold_boundaries[BV-05] PASSED [ 53%]
+tests/test_pricing.py::test_P2_discount_threshold_boundaries[BV-06] PASSED [ 54%]
+tests/test_pricing.py::test_P2_discount_threshold_boundaries[BV-04-coupon] PASSED [ 55%]
+tests/test_pricing.py::test_P2_discount_threshold_boundaries[BV-05-coupon] PASSED [ 56%]
+tests/test_pricing.py::test_P2_discount_threshold_boundaries[BV-05-none] PASSED [ 57%]
+tests/test_pricing.py::test_P2_discount_decision_table[DT-D-R1] PASSED   [ 58%]
+tests/test_pricing.py::test_P2_discount_decision_table[DT-D-R2] PASSED   [ 60%]
+tests/test_pricing.py::test_P2_discount_decision_table[DT-D-R3] PASSED   [ 61%]
+tests/test_pricing.py::test_P2_discount_decision_table[DT-D-R4] PASSED   [ 62%]
+tests/test_pricing.py::test_P2_discount_decision_table[DT-D-R5] PASSED   [ 63%]
+tests/test_pricing.py::test_P2_discount_decision_table[DT-D-R6] PASSED   [ 64%]
+tests/test_pricing.py::test_P2_discount_decision_table[DT-D-R7] PASSED   [ 65%]
+tests/test_pricing.py::test_P2_discount_decision_table[DT-D-R8] PASSED   [ 66%]
+tests/test_pricing.py::test_P2_premium_and_coupon_do_not_stack PASSED    [ 67%]
+tests/test_pricing.py::test_P3_shipping_threshold_boundaries[BV-03] PASSED [ 68%]
+tests/test_pricing.py::test_P3_shipping_threshold_boundaries[BV-07] PASSED [ 70%]
+tests/test_pricing.py::test_P3_shipping_threshold_boundaries[BV-08] PASSED [ 71%]
+tests/test_pricing.py::test_P3_shipping_threshold_boundaries[BV-09] PASSED [ 72%]
+tests/test_pricing.py::test_P3_shipping_threshold_boundaries[BV-07-premium] PASSED [ 73%]
+tests/test_pricing.py::test_P3_shipping_threshold_boundaries[BV-08-premium] PASSED [ 74%]
+tests/test_pricing.py::test_P3_shipping_threshold_boundaries[BV-07-express] FAILED [ 75%]
+tests/test_pricing.py::test_P3_shipping_threshold_boundaries[BV-08-express] PASSED [ 76%]
+tests/test_pricing.py::test_P3_shipping_decision_table[DT-S-R1] PASSED   [ 77%]
+tests/test_pricing.py::test_P3_shipping_decision_table[DT-S-R2] PASSED   [ 78%]
+tests/test_pricing.py::test_P3_shipping_decision_table[DT-S-R3] PASSED   [ 80%]
+tests/test_pricing.py::test_P3_shipping_decision_table[DT-S-R4] PASSED   [ 81%]
+tests/test_pricing.py::test_P3_shipping_decision_table[DT-S-R5] PASSED   [ 82%]
+tests/test_pricing.py::test_P3_shipping_decision_table[DT-S-R6] PASSED   [ 83%]
+tests/test_pricing.py::test_P3_shipping_decision_table[DT-S-R7] FAILED   [ 84%]
+tests/test_pricing.py::test_P3_shipping_decision_table[DT-S-R8] PASSED   [ 85%]
+tests/test_pricing.py::test_P4_order_total[BV-10] PASSED                 [ 86%]
+tests/test_pricing.py::test_P4_order_total[BV-11] PASSED                 [ 87%]
+tests/test_pricing.py::test_P4_order_total[BV-12] PASSED                 [ 88%]
+tests/test_pricing.py::test_P4_order_total[BV-13] PASSED                 [ 90%]
+tests/test_pricing.py::test_P4_order_total[EP-R2-a] PASSED               [ 91%]
+tests/test_pricing.py::test_P4_order_total[EP-R2-b] PASSED               [ 92%]
+tests/test_pricing.py::test_P4_order_total[EP-express] FAILED            [ 93%]
+tests/test_pricing.py::test_P4_order_total[EP-coupon-express] FAILED     [ 94%]
+tests/test_pricing.py::test_P4_order_total[EP-all-flags] PASSED          [ 95%]
+tests/test_pricing.py::test_P4_order_total[EP-original-subtotal] PASSED  [ 96%]
+tests/test_pricing.py::test_P4_discount_is_rounded_down_not_to_nearest PASSED [ 97%]
+tests/test_starter.py::test_standard_shipping PASSED                     [ 98%]
+tests/test_starter.py::test_order_reduces_stock PASSED                   [100%]
+
+================================== FAILURES ===================================
+_____________ test_O2_flags_are_passed_to_pricing[coupon-express] _____________
+
+shop = <bookstore.orders.Bookstore object at 0x00000274A79E3430>
+kwargs = {'coupon': True, 'express': True}, quantity = 1, unit_price = 5000
+expected_total = 6250
+
+    @pytest.mark.parametrize(
+        "kwargs, quantity, unit_price, expected_total",
+        [
+            ({"premium": True}, 10, 1500, 12750),          # 15000 premium
+            ({"coupon": True, "express": True}, 1, 5000, 6250),
+            ({"express": True}, 1, 5000, 6500),
+            ({"premium": True, "express": True}, 1, 5000, 5000),  # 4500 + 500
+        ],
+        ids=["premium", "coupon-express", "express", "premium-express"],
+    )
+    def test_O2_flags_are_passed_to_pricing(shop, kwargs, quantity, unit_price,
+                                            expected_total):
+        """REQ O2, P2, P3, P4: the stored total uses the customer's flags."""
+        total = shop.place("O1", "C", quantity, unit_price, **kwargs)
+>       assert total == expected_total
+E       assert 5750 == 6250
+
+tests\test_orders.py:129: AssertionError
+________________ test_O2_flags_are_passed_to_pricing[express] _________________
+
+shop = <bookstore.orders.Bookstore object at 0x00000274A79E3570>
+kwargs = {'express': True}, quantity = 1, unit_price = 5000
+expected_total = 6500
+
+    @pytest.mark.parametrize(
+        "kwargs, quantity, unit_price, expected_total",
+        [
+            ({"premium": True}, 10, 1500, 12750),          # 15000 premium
+            ({"coupon": True, "express": True}, 1, 5000, 6250),
+            ({"express": True}, 1, 5000, 6500),
+            ({"premium": True, "express": True}, 1, 5000, 5000),  # 4500 + 500
+        ],
+        ids=["premium", "coupon-express", "express", "premium-express"],
+    )
+    def test_O2_flags_are_passed_to_pricing(shop, kwargs, quantity, unit_price,
+                                            expected_total):
+        """REQ O2, P2, P3, P4: the stored total uses the customer's flags."""
+        total = shop.place("O1", "C", quantity, unit_price, **kwargs)
+>       assert total == expected_total
+E       assert 6000 == 6500
+
+tests\test_orders.py:129: AssertionError
+____________ test_P3_shipping_threshold_boundaries[BV-07-express] _____________
+
+subtotal = 14999, premium = False, express = True, expected = 1500
+
+    @pytest.mark.parametrize(
+        "subtotal, premium, express, expected",
+        [
+            (1, F, F, 1000),       # BV-03
+            (14999, F, F, 1000),   # BV-07
+            (15000, F, F, 0),      # BV-08 on threshold ("at least")
+            (15001, F, F, 0),      # BV-09
+            (14999, T, F, 500),
+            (15000, T, F, 0),
+            (14999, F, T, 1500),
+            (15000, F, T, 0),
+        ],
+        ids=["BV-03", "BV-07", "BV-08", "BV-09", "BV-07-premium",
+             "BV-08-premium", "BV-07-express", "BV-08-express"],
+    )
+    def test_P3_shipping_threshold_boundaries(subtotal, premium, express, expected):
+        """REQ P3 | BV-03, BV-07..BV-09: 15 000 is inclusive for free shipping."""
+>       assert shipping_fee(subtotal, premium, express) == expected
+E       assert 1000 == 1500
+E        +  where 1000 = shipping_fee(14999, False, True)
+
+tests\test_pricing.py:126: AssertionError
+__________________ test_P3_shipping_decision_table[DT-S-R7] ___________________
+
+subtotal = 5000, premium = False, express = True, expected = 1500
+
+    @pytest.mark.parametrize(
+        "subtotal, premium, express, expected",
+        [
+            (20000, T, T, 0),     # R1 -> S1
+            (20000, T, F, 0),     # R2 -> S1
+            (20000, F, T, 0),     # R3 -> S1
+            (20000, F, F, 0),     # R4 -> S1
+            (5000, T, T, 500),    # R5 -> S2 (premium wins over express)
+            (5000, T, F, 500),    # R6 -> S2
+            (5000, F, T, 1500),   # R7 -> S3
+            (5000, F, F, 1000),   # R8 -> S4
+        ],
+        ids=[f"DT-S-R{i}" for i in range(1, 9)],
+    )
+    def test_P3_shipping_decision_table(subtotal, premium, express, expected):
+        """REQ P3 | DT-S R1..R8: every rule of the full shipping table."""
+>       assert shipping_fee(subtotal, premium, express) == expected
+E       assert 1000 == 1500
+E        +  where 1000 = shipping_fee(5000, False, True)
+
+tests\test_pricing.py:148: AssertionError
+_______________________ test_P4_order_total[EP-express] _______________________
+
+subtotal = 5000, premium = False, coupon = False, express = True
+expected = 6500
+
+    @pytest.mark.parametrize(
+        "subtotal, premium, coupon, express, expected",
+        [
+            (10000, T, F, F, 9000),    # BV-10: 10000 - 1500 + 500
+            (14999, T, F, F, 13250),   # BV-11: floor(2249.85)=2249
+            (15000, T, F, F, 12750),   # BV-12: free shipping by original subtotal
+            (9999, F, T, F, 10500),    # BV-13: floor(499.95)=499
+            (999, F, T, F, 1950),      # EP-R2: floor(49.95)=49
+            (1, F, T, F, 1001),        # EP-R2: floor(0.05)=0
+            (5000, F, F, T, 6500),     # express fee added
+            (5000, F, T, T, 6250),     # 5000 - 250 + 1500
+            (20000, T, T, T, 17000),   # 20000 - 3000 + 0
+            (15000, F, T, F, 14250),   # 15000 - 750 = 14250 < 15000, still free
+        ],
+        ids=["BV-10", "BV-11", "BV-12", "BV-13", "EP-R2-a", "EP-R2-b",
+             "EP-express", "EP-coupon-express", "EP-all-flags",
+             "EP-original-subtotal"],
+    )
+    def test_P4_order_total(subtotal, premium, coupon, express, expected):
+        """REQ P4 | BV-10..BV-13, EP-R1/R2: total, floor rounding, eligibility."""
+>       assert order_total(subtotal, premium, coupon, express) == expected
+E       assert 6000 == 6500
+E        +  where 6000 = order_total(5000, False, False, True)
+
+tests\test_pricing.py:174: AssertionError
+___________________ test_P4_order_total[EP-coupon-express] ____________________
+
+subtotal = 5000, premium = False, coupon = True, express = True, expected = 6250
+
+    @pytest.mark.parametrize(
+        "subtotal, premium, coupon, express, expected",
+        [
+            (10000, T, F, F, 9000),    # BV-10: 10000 - 1500 + 500
+            (14999, T, F, F, 13250),   # BV-11: floor(2249.85)=2249
+            (15000, T, F, F, 12750),   # BV-12: free shipping by original subtotal
+            (9999, F, T, F, 10500),    # BV-13: floor(499.95)=499
+            (999, F, T, F, 1950),      # EP-R2: floor(49.95)=49
+            (1, F, T, F, 1001),        # EP-R2: floor(0.05)=0
+            (5000, F, F, T, 6500),     # express fee added
+            (5000, F, T, T, 6250),     # 5000 - 250 + 1500
+            (20000, T, T, T, 17000),   # 20000 - 3000 + 0
+            (15000, F, T, F, 14250),   # 15000 - 750 = 14250 < 15000, still free
+        ],
+        ids=["BV-10", "BV-11", "BV-12", "BV-13", "EP-R2-a", "EP-R2-b",
+             "EP-express", "EP-coupon-express", "EP-all-flags",
+             "EP-original-subtotal"],
+    )
+    def test_P4_order_total(subtotal, premium, coupon, express, expected):
+        """REQ P4 | BV-10..BV-13, EP-R1/R2: total, floor rounding, eligibility."""
+>       assert order_total(subtotal, premium, coupon, express) == expected
+E       assert 5750 == 6250
+E        +  where 5750 = order_total(5000, False, True, True)
+
+tests\test_pricing.py:174: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_orders.py::test_O2_flags_are_passed_to_pricing[coupon-express]
+FAILED tests/test_orders.py::test_O2_flags_are_passed_to_pricing[express] - a...
+FAILED tests/test_pricing.py::test_P3_shipping_threshold_boundaries[BV-07-express]
+FAILED tests/test_pricing.py::test_P3_shipping_decision_table[DT-S-R7] - asse...
+FAILED tests/test_pricing.py::test_P4_order_total[EP-express] - assert 6000 =...
+FAILED tests/test_pricing.py::test_P4_order_total[EP-coupon-express] - assert...
+======================== 6 failed, 84 passed in 0.30s =========================
