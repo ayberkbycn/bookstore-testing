@@ -18,7 +18,7 @@ def shipping_fee(subtotal, premium, express):
     if premium:
         return 500
     if express:
-        return 1000
+        return 1500
     return 1000
 
 
