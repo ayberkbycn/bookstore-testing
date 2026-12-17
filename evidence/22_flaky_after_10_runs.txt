@@ -1,0 +1,15 @@
+Module: flaky_demo/demo_isolated.py
+Runs: 10 (seed = run number)
+
+run  1  seed= 1  PASS  order=place_order_reduces_stock -> unknown_order_cannot_be_shipped -> initial_stock_is_five  [3 passed in 0.02s]
+run  2  seed= 2  PASS  order=place_order_reduces_stock -> unknown_order_cannot_be_shipped -> initial_stock_is_five  [3 passed in 0.02s]
+run  3  seed= 3  PASS  order=place_order_reduces_stock -> unknown_order_cannot_be_shipped -> initial_stock_is_five  [3 passed in 0.02s]
+run  4  seed= 4  PASS  order=unknown_order_cannot_be_shipped -> place_order_reduces_stock -> initial_stock_is_five  [3 passed in 0.02s]
+run  5  seed= 5  PASS  order=initial_stock_is_five -> place_order_reduces_stock -> unknown_order_cannot_be_shipped  [3 passed in 0.01s]
+run  6  seed= 6  PASS  order=place_order_reduces_stock -> initial_stock_is_five -> unknown_order_cannot_be_shipped  [3 passed in 0.01s]
+run  7  seed= 7  PASS  order=unknown_order_cannot_be_shipped -> initial_stock_is_five -> place_order_reduces_stock  [3 passed in 0.01s]
+run  8  seed= 8  PASS  order=unknown_order_cannot_be_shipped -> place_order_reduces_stock -> initial_stock_is_five  [3 passed in 0.01s]
+run  9  seed= 9  PASS  order=initial_stock_is_five -> unknown_order_cannot_be_shipped -> place_order_reduces_stock  [3 passed in 0.01s]
+run 10  seed=10  PASS  order=place_order_reduces_stock -> initial_stock_is_five -> unknown_order_cannot_be_shipped  [3 passed in 0.02s]
+
+Result: 10/10 runs passed, 0/10 failed

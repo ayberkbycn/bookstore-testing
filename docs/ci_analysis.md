@@ -17,11 +17,13 @@
 
 | # | Purpose | Commit | Result | Evidence |
 |---|---|---|---|---|
-| 1 | Successful run on the corrected implementation | `b7e0e84` | passed (90 tests) | `evidence/18_ci_green_before_fault.png` |
-| 2 | Temporary fault pushed | *(see screenshot)* | failed (6 tests) | `evidence/19_fault_local.txt`, `evidence/19_ci_fault_red.png` |
-| 3 | Fault reverted | *(see screenshot)* | passed (90 tests) | `evidence/20_revert_local.txt`, `evidence/20_ci_restored_green.png` |
+| 1 | Successful run on the corrected implementation (run #7) | `b7e0e84` | passed (90 tests) | `evidence/18_ci_green_before_fault.png` |
+| 2 | Temporary fault pushed (run #8) | `4ad7e69` | failed: 6 failed, 84 passed | `evidence/19_fault_local.txt`, `evidence/19_ci_fault_red.png` |
+| 3 | Fault reverted (run #9) | `c5c20e4` | passed (90 tests) | `evidence/20_revert_local.txt`, `evidence/20_ci_restored_green.png` |
 
 **Temporary fault:** `bookstore/pricing.py` line 21, `return 1500` → `return 1000` (non-premium express shipping charged as standard shipping, violating P3). It was introduced in its own commit and removed with `git revert`, so the history shows exactly what was injected and removed.
+
+The CI log of run #8 (Python 3.12.16 on Linux) shows the failing assertions, e.g. `assert 1000 == 1500` where `1000 = shipping_fee(14999, False, True)`. The coverage report in the same failed run still shows **100% statement and 100% branch coverage**: the fault was found by assertions on the right inputs, not by coverage.
 
 **Tests that detected it (6):** `test_P3_shipping_decision_table[DT-S-R7]`, `test_P3_shipping_threshold_boundaries[BV-07-express]`, `test_P4_order_total[EP-express]`, `test_P4_order_total[EP-coupon-express]`, `test_O2_flags_are_passed_to_pricing[express]`, `test_O2_flags_are_passed_to_pricing[coupon-express]`. The starter suite would not have detected it: its only shipping test uses `express=False`.
 
